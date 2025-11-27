@@ -1,0 +1,28 @@
+<resources>
+    <string name="loginTitle">Login</string>
+    <string name="loginUserTextFieldPlaceholder">Email</string>
+    <string name="loginPassTextFieldPlaceholder">Senha</string>
+    <string name="loginScreenCreateAccount">Não tem uma conta?</string>
+    <string name="loginScreenPageCreateAccount">Cadastre-se</string>
+
+    <!-- Generic UI Strings -->
+    <string name="uiTogglePasswordVisibilityContentDescription">Alternar visibilidade da senha</string>
+    <string name="uiGoogleButtonContentDescription">Entrar com Google</string>
+    <string name="loginBackgroundImageContentDescription">Imagem de fundo de login</string>
+    <string name="authErrorGoogle">Ocorreu algo de errado.</string>
+
+    <!-- SignUp Screen Strings -->
+    <string name="signUpTitle">Cadastro</string>
+    <string name="signUpPasswordStrengthMessage">A senha precisa ser forte</string>
+    <string name="signUpIncorrectData">Por favor, corrija os dados incorretos</string>
+    <string name="signUpButtonText">Cadastrar</string>
+    <string name="signUpNameAndLastName">Nome e Sobrenome</string>
+    <string name="signUpConfirmPassword">Confirmar Senha</string>
+    <string name="signUpEmailConfirmationTitle">Confirme seu E-mail</string>
+    <string name="signUpEmailConfirmationMessage">Um link de confirmação foi enviado para o seu endereço de e-mail. Por favor, verifique sua caixa de entrada para completar o cadastro.</string>
+    <string name="dialogButtonOk">OK</string>
+
+    <!-- Login Screen Strings -->
+    <string name="loginEmailNotConfirmedTitle">E-mail Não Confirmado</string>
+    <string name="loginEmailNotConfirmedMessage">Você precisa confirmar seu endereço de e-mail antes de fazer o login. Por favor, verifique sua caixa de entrada para o link de confirmação.</string>
+</resources>

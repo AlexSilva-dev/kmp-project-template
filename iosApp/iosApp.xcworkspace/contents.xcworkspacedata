@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:ios.xcodeproj">
+   </FileRef>
+   <Group
+      location = "group:Kotlin Debug"
+      name = "Kotlin Debug">
+      <Group
+         location = "container:../composeApp/src/commonMain"
+         name = "commonMain">
+         <Group
+            location = "group:composeResources"
+            name = "composeResources">
+            <Group
+               location = "group:drawable"
+               name = "drawable">
+               <FileRef
+                  location = "group:compose-multiplatform.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:background_login.jpg">
+               </FileRef>
+               <FileRef
+                  location = "group:google_brand_web_dark_rd.png">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:values-pt-rBR"
+               name = "values-pt-rBR">
+               <FileRef
+                  location = "group:TopicsScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:FlashcardGenerationScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:FlashcardScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:LoginScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:commonStrings.xml">
+               </FileRef>
+            </Group>
+            <Group
+               location = "group:values-en"
+               name = "values-en">
+               <FileRef
+                  location = "group:TopicsScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:FlashcardGenerationScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:FlashcardScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:LoginScreen.xml">
+               </FileRef>
+               <FileRef
+                  location = "group:commonStrings.xml">
+               </FileRef>
+            </Group>
+         </Group>
+         <Group
+            location = "group:kotlin"
+            name = "kotlin">
+            <Group
+               location = "group:com"
+               name = "com">
+               <Group
+                  location = "group:example"
+                  name = "example">
+                  <Group
+                     location = "group:template"
+                     name = "template">
+                     <Group
+                        location = "group:app"
+                        name = "app">
+                        <Group
+                           location = "group:ui"
+                           name = "ui">
+                           <Group
+                              location = "group:viewModels"
+                              name = "viewModels">
+                              <FileRef
+                                 location = "group:AppViewModel.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:BaseState.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:components"
+                              name = "components">
+                              <FileRef
+                                 location = "group:GoogleButton.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AppSurface.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AppButton.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AppText.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AppTextField.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:layouts"
+                              name = "layouts">
+                              <FileRef
+                                 location = "group:CleanLayout.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:mainLayout.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:theme"
+                              name = "theme">
+                              <FileRef
+                                 location = "group:Colors.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:Shapes.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:Theme.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:Types.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <FileRef
+                           location = "group:App.kt">
+                        </FileRef>
+                        <Group
+                           location = "group:di"
+                           name = "di">
+                           <FileRef
+                              location = "group:moduleCompose.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:moduleCore.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:moduleTarget.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:utils"
+                           name = "utils">
+                           <FileRef
+                              location = "group:PlatformDateTimeFormatter.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:DateFormattingExtension.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:ComposeAppConstants.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:TimeFormattingExtension.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:initializations"
+                           name = "initializations">
+                           <FileRef
+                              location = "group:KoinInit.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:navigations"
+                           name = "navigations">
+                           <FileRef
+                              location = "group:AppNavigation.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:AuthNavigationHandler.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:BarItens.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:Screen.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:NavControllerHolder.kt">
+                           </FileRef>
+                           <FileRef
+                              location = "group:ExternalUriHandler.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:infrastructure"
+                           name = "infrastructure">
+                           <Group
+                              location = "group:dataSources"
+                              name = "dataSources">
+                              <FileRef
+                                 location = "group:SettingsDataStoreImpl.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:CreateSettingsLibrary.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:SettingsDataStore.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:repositories"
+                              name = "repositories">
+                              <FileRef
+                                 location = "group:LocaleSettingsRepositoryImpl.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:dtos"
+                              name = "dtos">
+                              <Group
+                                 location = "group:mappers"
+                                 name = "mappers">
+                                 <FileRef
+                                    location = "group:LocaleSettingsToDto.kt">
+                                 </FileRef>
+                                 <FileRef
+                                    location = "group:LocaleSettingsDtoToDomain.kt">
+                                 </FileRef>
+                              </Group>
+                              <FileRef
+                                 location = "group:LocaleSettingsDto.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:services"
+                              name = "services">
+                              <FileRef
+                                 location = "group:LocaleSettingsService.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <Group
+                           location = "group:domain"
+                           name = "domain">
+                           <Group
+                              location = "group:ports"
+                              name = "ports">
+                              <FileRef
+                                 location = "group:LocaleSettingsRepository.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:useCases"
+                              name = "useCases">
+                              <FileRef
+                                 location = "group:GetLocaleSettingsUseCase.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:SetLocaleSettingsUseCase.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:entities"
+                              name = "entities">
+                              <FileRef
+                                 location = "group:LocaleSettings.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                     </Group>
+                     <Group
+                        location = "group:quiz"
+                        name = "quiz">
+                        <Group
+                           location = "group:ui"
+                           name = "ui">
+                           <Group
+                              location = "group:viewModels"
+                              name = "viewModels">
+                              <FileRef
+                                 location = "group:FlashcardViewModel.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:FlashcardHomeViewModel.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:TopicViewModel.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:screens"
+                              name = "screens">
+                              <FileRef
+                                 location = "group:FlashcardScreen.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:FlashcardGenerationScreen.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:TopicScreen.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <Group
+                           location = "group:infrastructure"
+                           name = "infrastructure">
+                           <Group
+                              location = "group:dataSources"
+                              name = "dataSources">
+                              <FileRef
+                                 location = "group:TopicDataSourceCommon.kt">
+                              </FileRef>
+                              <Group
+                                 location = "group:local"
+                                 name = "local">
+                              </Group>
+                              <FileRef
+                                 location = "group:QuizDataSourceCommon.kt">
+                              </FileRef>
+                              <Group
+                                 location = "group:remote"
+                                 name = "remote">
+                                 <FileRef
+                                    location = "group:TopicRemoteDataSourceImpl.kt">
+                                 </FileRef>
+                                 <FileRef
+                                    location = "group:QuizRemoteDataSourceImpl.kt">
+                                 </FileRef>
+                              </Group>
+                           </Group>
+                           <Group
+                              location = "group:repositories"
+                              name = "repositories">
+                              <FileRef
+                                 location = "group:QuizRepositoryCommonImpl.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:TopicRepositoryCommonImpl.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <Group
+                           location = "group:domain"
+                           name = "domain">
+                           <Group
+                              location = "group:ports"
+                              name = "ports">
+                              <FileRef
+                                 location = "group:TopicRepository.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:QuizRepository.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:useCases"
+                              name = "useCases">
+                              <FileRef
+                                 location = "group:GetQuizUseCaseImpl.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:GetQuizzesByTopicUseCaseImpl.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:GetAllTopicsUseCase.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AiGenerateQuizzesUseCase.kt">
+                              </FileRef>
+                              <Group
+                                 location = "group:interfaces"
+                                 name = "interfaces">
+                                 <FileRef
+                                    location = "group:GetAllTopicsUseCaseCommon.kt">
+                                 </FileRef>
+                                 <FileRef
+                                    location = "group:GetQuizUseCaseCommon.kt">
+                                 </FileRef>
+                                 <FileRef
+                                    location = "group:GetQuizzesByTopicUseCaseCommon.kt">
+                                 </FileRef>
+                              </Group>
+                           </Group>
+                        </Group>
+                     </Group>
+                     <Group
+                        location = "group:authentication"
+                        name = "authentication">
+                        <Group
+                           location = "group:ui"
+                           name = "ui">
+                           <Group
+                              location = "group:viewModels"
+                              name = "viewModels">
+                              <FileRef
+                                 location = "group:GoogleAuthorization.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:GoogleSignInResult.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:LoginViewModel.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:GoogleAuthHandlerViewModel.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:screens"
+                              name = "screens">
+                              <FileRef
+                                 location = "group:LoginScreen.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:AuthenticatingScreen.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <Group
+                           location = "group:infrastructure"
+                           name = "infrastructure">
+                           <Group
+                              location = "group:dataSources"
+                              name = "dataSources">
+                              <FileRef
+                                 location = "group:GoogleAuthDataSourceCommon.kt">
+                              </FileRef>
+                              <Group
+                                 location = "group:remote"
+                                 name = "remote">
+                                 <FileRef
+                                    location = "group:GoogleAuthDataSourceRemote.kt">
+                                 </FileRef>
+                              </Group>
+                           </Group>
+                           <Group
+                              location = "group:repositories"
+                              name = "repositories">
+                              <FileRef
+                                 location = "group:GoogleAuthRepository.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:TokenProvider.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:TokenProviderImpl.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                        <Group
+                           location = "group:domain"
+                           name = "domain">
+                           <Group
+                              location = "group:ports"
+                              name = "ports">
+                              <FileRef
+                                 location = "group:GoogleAuthRepositoryCommon.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:useCases"
+                              name = "useCases">
+                              <FileRef
+                                 location = "group:LoginGoogle.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:SaveCredentialsUseCase.kt">
+                              </FileRef>
+                              <FileRef
+                                 location = "group:GoogleAuthenticateUseCase.kt">
+                              </FileRef>
+                              <Group
+                                 location = "group:interfaces"
+                                 name = "interfaces">
+                                 <FileRef
+                                    location = "group:GoogleAuthenticateUseCaseCommon.kt">
+                                 </FileRef>
+                                 <FileRef
+                                    location = "group:SaveCredentialsUseCaseCommon.kt">
+                                 </FileRef>
+                              </Group>
+                           </Group>
+                        </Group>
+                     </Group>
+                  </Group>
+               </Group>
+            </Group>
+         </Group>
+      </Group>
+      <Group
+         location = "container:../composeApp/src/iosMain"
+         name = "iosMain">
+         <Group
+            location = "group:kotlin"
+            name = "kotlin">
+            <Group
+               location = "group:com"
+               name = "com">
+               <Group
+                  location = "group:example"
+                  name = "example">
+                  <Group
+                     location = "group:template"
+                     name = "template">
+                     <Group
+                        location = "group:app"
+                        name = "app">
+                        <Group
+                           location = "group:di"
+                           name = "di">
+                           <FileRef
+                              location = "group:ModuleKoinTarget.ios.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:utils"
+                           name = "utils">
+                           <FileRef
+                              location = "group:PlatformDateTimeFormatter.ios.kt">
+                           </FileRef>
+                        </Group>
+                        <Group
+                           location = "group:infrastructure"
+                           name = "infrastructure">
+                           <Group
+                              location = "group:dataSources"
+                              name = "dataSources">
+                              <FileRef
+                                 location = "group:CreateSettingsLibrary.ios.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:services"
+                              name = "services">
+                              <FileRef
+                                 location = "group:LocaleSettingsService.ios.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                     </Group>
+                     <FileRef
+                        location = "group:MainViewController.kt">
+                     </FileRef>
+                     <Group
+                        location = "group:authentication"
+                        name = "authentication">
+                        <Group
+                           location = "group:ui"
+                           name = "ui">
+                           <Group
+                              location = "group:viewModels"
+                              name = "viewModels">
+                              <FileRef
+                                 location = "group:GoogleAuthHandlerViewModel.ios.kt">
+                              </FileRef>
+                           </Group>
+                           <Group
+                              location = "group:screens"
+                              name = "screens">
+                              <FileRef
+                                 location = "group:LoginScreen.ios.kt">
+                              </FileRef>
+                           </Group>
+                        </Group>
+                     </Group>
+                  </Group>
+               </Group>
+            </Group>
+         </Group>
+      </Group>
+   </Group>
+   <FileRef
+      location = "group:Pods/Pods.xcodeproj">
+   </FileRef>
+</Workspace>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="loginTitle">Sign In</string>
+    <string name="loginUserTextFieldPlaceholder">Email</string>
+    <string name="loginPassTextFieldPlaceholder">Password</string>
+    <string name="loginScreenCreateAccount">Don't have an account?</string>
+    <string name="loginScreenPageCreateAccount">Sign Up</string>
+
+    <!-- Generic UI Strings -->
+    <string name="uiTogglePasswordVisibilityContentDescription">Toggle password visibility</string>
+    <string name="uiGoogleButtonContentDescription">Sign in with Google</string>
+    <string name="loginBackgroundImageContentDescription">Login background image</string>
+    <string name="authErrorGoogle">Something went wrong.</string>
+
+    <!-- SignUp Screen Strings -->
+    <string name="signUpTitle">Sign Up</string>
+    <string name="signUpPasswordStrengthMessage">Password must be strong</string>
+    <string name="signUpIncorrectData">Please correct the incorrect data</string>
+    <string name="signUpButtonText">Sign Up</string>
+    <string name="signUpNameAndLastName">Name and Last Name</string>
+    <string name="signUpConfirmPassword">Confirm Password</string>
+    <string name="signUpEmailConfirmationTitle">Confirm Your Email</string>
+    <string name="signUpEmailConfirmationMessage">A confirmation link has been sent to your email address. Please check your inbox to complete the registration.</string>
+    <string name="dialogButtonOk">OK</string>
+
+    <!-- Login Screen Strings -->
+    <string name="loginEmailNotConfirmedTitle">Email Not Confirmed</string>
+    <string name="loginEmailNotConfirmedMessage">You must confirm your email address before logging in. Please check your inbox for the confirmation link.</string>
+</resources>

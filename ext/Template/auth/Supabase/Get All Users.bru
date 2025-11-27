@@ -1,0 +1,30 @@
+meta {
+  name: Get All Users
+  type: http
+  seq: 2
+}
+
+get {
+  url: https://dusdeooorohgxiufmobl.supabase.co/auth/v1/admin/users/
+  body: none
+  auth: apikey
+}
+
+auth:apikey {
+  key: apikey
+  value: sb_secret_VBzIJ2MVC1JU1TipShSQ4g_sqlr_6RX
+  placement: header
+}
+
+body:json {
+  {
+      "app_metadata": {
+          "roles": ["basic_user"]
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

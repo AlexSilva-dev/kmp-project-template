@@ -1,0 +1,32 @@
+meta {
+  name: Change Role Graph
+  type: http
+  seq: 3
+}
+
+put {
+  url: https://dusdeooorohgxiufmobl.supabase.co/auth/v1/admin/users/a0503528-c897-475c-a5cd-8ee19cc11243
+  body: json
+  auth: apikey
+}
+
+auth:apikey {
+  key: apikey
+  value: sb_secret_VBzIJ2MVC1JU1TipShSQ4g_sqlr_6RX
+  placement: header
+}
+
+body:json {
+  {
+    "user_metadata": {
+      "roles": [
+        "basic_user"
+      ]
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

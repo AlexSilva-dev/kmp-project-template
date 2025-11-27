@@ -1,0 +1,26 @@
+source 'https://cdn.cocoapods.org'
+platform :ios, '16.6'
+
+target 'iosApp' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+  pod 'composeApp', :path => '../composeApp'
+end
+
+post_install do |installer|
+  ignored_targets = ['KotlinGradlePlugin', 'composeApp']
+
+  installer.pods_project.targets.each do |target|
+    next if ignored_targets.include?(target.name)
+
+    puts "✅ Patching deployment target for: #{target.name}"
+
+    target.build_configurations.each do |config|
+      if target.name == 'iosApp'
+        config.build_settings['PRODUCT_NAME'] = 'iosApp'
+      end
+
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.6'
+    end
+  end
+end

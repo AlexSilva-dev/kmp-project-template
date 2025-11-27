@@ -1,0 +1,41 @@
+<resources>
+
+    <string name="uiTopicsScreenLabel">
+
+        Tópicos
+
+    </string>
+
+    <string name="uiGenerationFlashcardsScreenLabel">
+
+        Criar Flashcards
+
+    </string>
+
+    <string name="uiReviewFlashcardsScreenLabel">
+        Revisão de Flashcards
+
+    </string>
+
+    <string name="uiSignIn">
+
+        Entrar
+
+    </string>
+
+    <string name="uiSignInWithGoogle">
+
+        Entrar com o Google
+
+    </string>
+
+    <string name="uiLogout">
+        Logout
+    </string>
+
+    <string name="uiSomethingWentWrong">
+
+        Algo deu errado
+
+    </string>
+</resources>

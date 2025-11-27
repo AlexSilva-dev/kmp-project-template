@@ -1,0 +1,8 @@
+<resources>
+    <string name="quizTitleFlashcards">Gerar Flashcards</string>
+    <string name="quizFlashcardGenerationBtnGenerationPlaceholder">O que você deseja estudar hoje?</string>
+    <string name="quizBtnGeneration">Criar</string>
+    <string name="quizBtnSeeResult">Ver Resultado</string>
+    <string name="quizBtnNext">Próximo</string>
+    <string name="quizTitleTopics">Lista de Assuntos</string>
+</resources>

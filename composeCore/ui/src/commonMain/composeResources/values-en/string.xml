@@ -1,0 +1,13 @@
+<resources>
+    <string name="uiSignInWarningPasswordLevelStrong">
+        Password Strong!
+    </string>
+
+    <string name="uiSignInWarningPasswordLevelWeak">
+        Password Weak!
+    </string>
+
+    <string name="uiSignInWarningPasswordLevel">
+        It must contain at least: One secret letter, one lowercase letter, one number, and one special character.
+    </string>
+</resources>
