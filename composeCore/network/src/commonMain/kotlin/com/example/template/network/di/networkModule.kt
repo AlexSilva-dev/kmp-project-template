@@ -4,6 +4,7 @@ import io.github.jan.supabase.auth.Auth as supabaseAuth
 import com.example.template.network.domain.entities.SupabaseAuthConfigPlatform
 import com.example.template.settings.domain.entities.AppConfig
 import io.github.jan.supabase.SupabaseClient
+import io.github.jan.supabase.annotations.SupabaseExperimental
 import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.compose.auth.ComposeAuth
 import io.github.jan.supabase.compose.auth.appleNativeLogin
@@ -25,6 +26,7 @@ object HttpClients {
     val Public = named("RefreshTokenHttpClient")
 }
 
+@OptIn(SupabaseExperimental::class)
 val networkModule: Module = module {
 
     // Http Clients
@@ -97,6 +99,7 @@ val networkModule: Module = module {
             //...
             install(supabaseAuth) {
                 configPlatform()
+                urlLauncher = urlLauncherAdapted
             }
 
             install(ComposeAuth) {
