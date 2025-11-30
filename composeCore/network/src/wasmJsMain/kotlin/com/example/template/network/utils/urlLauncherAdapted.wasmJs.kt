@@ -1,4 +1,4 @@
-package com.example.template.network.di
+package com.example.template.network.utils
 
 import io.github.jan.supabase.auth.UrlLauncher
 

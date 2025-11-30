@@ -1,4 +1,4 @@
-package com.example.template.network.di
+package com.example.template.network.utils
 
 import io.github.jan.supabase.SupabaseClient
 import io.github.jan.supabase.annotations.SupabaseExperimental

@@ -136,6 +136,12 @@ buildkonfig {
                 name = "SERVER_HOST",
                 value = "10.0.2.2"
             )
+
+            buildConfigField(
+                type = FieldSpec.Type.STRING,
+                name = "SUPABASE_URL",
+                value = envShared.getProperty("android.supabase.url")
+            )
         }
 
         create("ios") {

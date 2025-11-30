@@ -1,5 +1,7 @@
 package com.example.template.network.di
 
+import com.example.template.network.utils.urlLauncherAdapted
+
 import io.github.jan.supabase.auth.Auth as supabaseAuth
 import com.example.template.network.domain.entities.SupabaseAuthConfigPlatform
 import com.example.template.settings.domain.entities.AppConfig
