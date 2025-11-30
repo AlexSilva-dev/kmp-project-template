@@ -4,6 +4,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -41,11 +42,15 @@ import com.example.template.features.authentication.authentication.generated.res
 import com.example.template.features.authentication.authentication.generated.resources.signUpNameAndLastName
 import com.example.template.features.authentication.authentication.generated.resources.signUpPasswordStrengthMessage
 import com.example.template.features.authentication.authentication.generated.resources.signUpTitle
+import com.example.template.ui.ui.components.AppAlertDialog
 import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.AppCard
+import com.example.template.ui.ui.components.AppLoadingOverlay
 import com.example.template.ui.ui.components.AppPasswordTextField
-import com.example.template.ui.ui.components.AppSurface
 import com.example.template.ui.ui.components.AppText
 import com.example.template.ui.ui.components.AppTextField
+import com.example.template.ui.ui.components.ScreenHeader
 import compose.icons.EvaIcons
 import compose.icons.evaicons.Outline
 import compose.icons.evaicons.outline.ArrowBack
@@ -64,40 +69,28 @@ fun SignUpWithEmailScreen(
     val tooltipState: TooltipState = rememberTooltipState()
 
     if (signUpViewModelData.showConfirmationMessage) {
-        AlertDialog(
+        AppAlertDialog(
             onDismissRequest = {
                 signUpWithEmailViewModel.onConfirmationMessageDismissed()
             },
-            title = {
-                AppText(stringResource(Res.string.signUpEmailConfirmationTitle))
+            onConfirmation = {
+                signUpWithEmailViewModel.onConfirmationMessageDismissed()
+                onLoginNavigate()
             },
-            text = {
-                AppText(stringResource(Res.string.signUpEmailConfirmationMessage))
-            },
-            confirmButton = {
-                TextButton(
-                    onClick = {
-                        signUpWithEmailViewModel.onConfirmationMessageDismissed()
-                        onLoginNavigate()
-                    }
-                ) {
-                    AppText(stringResource(Res.string.dialogButtonOk))
-                }
-            }
+            title = stringResource(Res.string.signUpEmailConfirmationTitle),
+            text = stringResource(Res.string.signUpEmailConfirmationMessage),
+            confirmButtonText = stringResource(Res.string.dialogButtonOk)
         )
     }
 
     val signInState = signUpViewModelData.signInState
     if (signInState is BaseState.Error) {
-        AlertDialog(
+        AppAlertDialog(
             onDismissRequest = { signUpWithEmailViewModel.onResetSignInState() },
-            title = { AppText("Error") },
-            text = { AppText(signInState.message ?: "An unknown error occurred.") },
-            confirmButton = {
-                TextButton(onClick = { signUpWithEmailViewModel.onResetSignInState() }) {
-                    AppText(stringResource(Res.string.dialogButtonOk))
-                }
-            }
+            onConfirmation = { signUpWithEmailViewModel.onResetSignInState() },
+            title = "Error",
+            text = signInState.message ?: "An unknown error occurred.",
+            confirmButtonText = stringResource(Res.string.dialogButtonOk)
         )
     }
 
@@ -120,8 +113,10 @@ fun SignUpWithEmailScreen(
                 .fillMaxSize()
         )
 
-        AppSurface(
-            color = MaterialTheme.colorScheme.background.copy(alpha = 0.7f),
+        AppCard(
+            colors = CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.background.copy(alpha = 0.7f)
+            ),
             shape = MaterialTheme.shapes.extraLarge,
             modifier = Modifier
                 .size(width = 450.dp, height = 500.dp)
@@ -129,18 +124,10 @@ fun SignUpWithEmailScreen(
 
         ) {
             if (signUpViewModelData.signInState is BaseState.Loading) {
-
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier
-                        .background(color = Color.Black.copy(alpha = 0.3f))
-                        .fillMaxSize()
-                ) {
-                    CircularProgressIndicator(
-                        color = MaterialTheme.colorScheme.onPrimary
-                    )
-                }
-
+                AppLoadingOverlay(
+                    backgroundColor = Color.Black.copy(alpha = 0.3f),
+                    indicatorColor = MaterialTheme.colorScheme.onPrimary
+                )
             } else {
                 Column(
                     verticalArrangement = Arrangement.SpaceAround,
@@ -149,41 +136,10 @@ fun SignUpWithEmailScreen(
                         .fillMaxSize()
                         .padding(15.dp)
                 ) {
-                    Row(
-                        horizontalArrangement = Arrangement.Center,
-                        verticalAlignment = Alignment.CenterVertically,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                        ) {
-
-                            IconButton(
-                                onClick = {
-                                    onLoginNavigate()
-                                },
-                                modifier = Modifier
-                                    .align(Alignment.CenterStart)
-                            ) {
-                                Icon(
-                                    EvaIcons.Outline.ArrowBack,
-                                    contentDescription = null
-                                )
-                            }
-
-                            AppText(
-                                text = stringResource(
-                                    Res.string.signUpTitle
-                                ),
-                                fontSize = MaterialTheme.typography.titleLarge.fontSize,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier
-                                    .align(Alignment.Center)
-                            )
-                        }
-                    }
+                    ScreenHeader(
+                        title = stringResource(Res.string.signUpTitle),
+                        onBackClick = onLoginNavigate
+                    )
 
                     AppTextField(
                         value = signUpViewModelData.fullName,

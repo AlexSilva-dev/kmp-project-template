@@ -13,8 +13,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.AssistChipDefaults.IconSize
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SegmentedButton
@@ -28,7 +28,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.example.template.ui.ui.components.AppText
 import com.example.template.app.ui.ui.viewModels.BaseState
 import com.example.template.features.authentication.quiz.generated.resources.Res
 import com.example.template.features.authentication.quiz.generated.resources.quizBtnNext
@@ -37,6 +36,8 @@ import com.example.template.quiz.domain.entities.Alternative
 import com.example.template.quiz.ui.viewModels.FlashcardData
 import com.example.template.quiz.ui.viewModels.FlashcardViewModel
 import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.AppCard
+import com.example.template.ui.ui.components.AppText
 import compose.icons.EvaIcons
 import compose.icons.evaicons.Outline
 import compose.icons.evaicons.outline.Checkmark
@@ -97,7 +98,8 @@ fun FlashcardScreen(
             }
 
         } else {
-            ElevatedCard(
+            AppCard(
+                elevation = CardDefaults.elevatedCardElevation(),
                 modifier = Modifier
                     .fillMaxWidth()
                     .weight(1f),
@@ -107,6 +109,7 @@ fun FlashcardScreen(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier
                         .fillMaxSize()
+                        .padding(16.dp)
                 ) {
                     AppText(
                         flashcardData.quizCurrent!!.question ?: "Algo deu errado"

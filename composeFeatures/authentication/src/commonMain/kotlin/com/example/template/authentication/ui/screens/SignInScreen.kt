@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
@@ -43,9 +44,12 @@ import com.example.template.features.authentication.authentication.generated.res
 import com.example.template.features.authentication.authentication.generated.resources.loginScreenPageCreateAccount
 import com.example.template.features.authentication.authentication.generated.resources.loginTitle
 import com.example.template.features.authentication.authentication.generated.resources.loginUserTextFieldPlaceholder
+import com.example.template.ui.ui.components.AppAlertDialog
 import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.AppCard
+import com.example.template.ui.ui.components.AppLoadingOverlay
 import com.example.template.ui.ui.components.AppPasswordTextField
-import com.example.template.ui.ui.components.AppSurface
 import com.example.template.ui.ui.components.AppText
 import com.example.template.ui.ui.components.AppTextField
 import com.example.template.ui.ui.components.GoogleButton
@@ -85,29 +89,23 @@ fun SignInScreen(
 
     // Dialog for "Email not confirmed"
     if (loginData.showEmailNotConfirmedMessage) {
-        AlertDialog(
+        AppAlertDialog(
             onDismissRequest = { signInViewModel.onConfirmationMessageDismissed() },
-            title = { AppText(stringResource(Res.string.loginEmailNotConfirmedTitle)) },
-            text = { AppText(stringResource(Res.string.loginEmailNotConfirmedMessage)) },
-            confirmButton = {
-                TextButton(onClick = { signInViewModel.onConfirmationMessageDismissed() }) {
-                    AppText(stringResource(Res.string.dialogButtonOk))
-                }
-            }
+            onConfirmation = { signInViewModel.onConfirmationMessageDismissed() },
+            title = stringResource(Res.string.loginEmailNotConfirmedTitle),
+            text = stringResource(Res.string.loginEmailNotConfirmedMessage),
+            confirmButtonText = stringResource(Res.string.dialogButtonOk)
         )
     }
 
     // Dialog for general errors
     if (loginState is BaseState.Error) {
-        AlertDialog(
+        AppAlertDialog(
             onDismissRequest = { signInViewModel.onResetLoginState() },
-            title = { AppText("Login Failed") },
-            text = { AppText(loginState.message ?: "An unknown error occurred.") },
-            confirmButton = {
-                TextButton(onClick = { signInViewModel.onResetLoginState() }) {
-                    AppText(stringResource(Res.string.dialogButtonOk))
-                }
-            }
+            onConfirmation = { signInViewModel.onResetLoginState() },
+            title = "Login Failed",
+            text = loginState.message ?: "An unknown error occurred.",
+            confirmButtonText = stringResource(Res.string.dialogButtonOk)
         )
     }
 
@@ -123,22 +121,20 @@ fun SignInScreen(
             modifier = Modifier.fillMaxSize()
         )
 
-        AppSurface(
-            color = MaterialTheme.colorScheme.background.copy(alpha = 0.7f),
+        AppCard(
+            colors = CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.background.copy(alpha = 0.7f)
+            ),
             shape = MaterialTheme.shapes.extraLarge,
             modifier = Modifier
                 .size(width = 450.dp, height = 500.dp)
                 .padding(horizontal = 4.dp)
         ) {
             if (loginState is BaseState.Loading) {
-                Box(
-                    contentAlignment = Alignment.Center,
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .background(color = Color.Black.copy(alpha = 0.3f))
-                ) {
-                    CircularProgressIndicator(color = MaterialTheme.colorScheme.onPrimary)
-                }
+                AppLoadingOverlay(
+                    backgroundColor = Color.Black.copy(alpha = 0.3f),
+                    indicatorColor = MaterialTheme.colorScheme.onPrimary
+                )
             } else {
                 Column(
                     verticalArrangement = Arrangement.Center,

@@ -36,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.rememberNavController
+import com.example.template.ui.ui.components.AppLoadingOverlay
 import com.example.template.ui.ui.components.AppText
 import com.example.template.app.ui.ui.viewModels.BaseState
 import com.example.template.features.authentication.quiz.generated.resources.Res
@@ -50,6 +51,7 @@ import kotlin.time.ExperimentalTime
 import kotlin.uuid.ExperimentalUuidApi
 import com.example.template.features.authentication.quiz.generated.resources.quizTitleTopics
 import com.example.template.ui.ui.components.AppButton
+import com.example.template.ui.ui.components.ScreenHeader
 import com.example.template.ui.utils.DateStyle
 import com.example.template.ui.utils.TimeStyle
 import com.example.template.ui.utils.formatDate
@@ -78,17 +80,11 @@ fun TopicsScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.Center,
-                modifier = Modifier
-                    .height(50.dp)
-            ) {
-                AppText(
-                    text = stringResource(Res.string.quizTitleTopics).trim(),
-                    style = MaterialTheme.typography.titleLarge
-                )
-            }
+            ScreenHeader(
+                title = stringResource(Res.string.quizTitleTopics).trim(),
+                showBackButton = false,
+                modifier = Modifier.height(50.dp)
+            )
 
             Column(
                 modifier = Modifier
@@ -185,19 +181,9 @@ fun TopicsScreen(
             }
         }
         if (onGetAllTopicsState == BaseState.Loading) {
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .background(
-                        color = Color.Black.copy(alpha = 0.5f)
-                    )
-            ) {
-                CircularProgressIndicator(
-                    modifier = Modifier
-                        .align(Alignment.Center)
-                        .size(MaterialTheme.typography.titleLarge.fontSize.value.dp)
-                )
-            }
+            AppLoadingOverlay(
+                indicatorModifier = Modifier.size(MaterialTheme.typography.titleLarge.fontSize.value.dp)
+            )
         }
     }
 }
